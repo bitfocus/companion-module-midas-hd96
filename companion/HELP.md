@@ -4,6 +4,11 @@ Control the Midas Heritage HD96-24 console from Bitfocus Companion over the netw
 
 > **Experimental.** Midas has not published the HD96 control protocol. This module was built from the console's own network traffic and tested on an HD96-24 with firmware 2.4.x. Test your buttons before using them in a show. This module is not made or endorsed by Midas / Music Tribe.
 
+## Compatibility
+
+- **Tested on:** Midas Heritage **HD96-24** with firmware **2.4.x**.
+- **Not tested yet:** HD96-Air and firmware older than 2.4. The same firmware package covers these consoles, so the module is expected to work, but some items (selected channel, scene info, meters) may differ. If something doesn't work on your console, please open an issue with your model and firmware version.
+
 ## Setup
 
 1. Connect the console's rear-panel **Ethernet** port to the same network as the Companion computer. The console IP is in **Setup → Network Configuration**.

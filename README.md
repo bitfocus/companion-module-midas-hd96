@@ -2,7 +2,9 @@
 
 Bitfocus Companion module for the **Midas Heritage HD96-24** console. See [HELP.md](./companion/HELP.md) for setup, actions, feedbacks and variables.
 
-> This module is not made or endorsed by Midas / Music Tribe. Midas has not published a control protocol for the HD96; the module was built by observing the console's own network traffic, for interoperability. It was tested on an HD96-24 running firmware 2.4.x.
+> This module is not made or endorsed by Midas / Music Tribe. Midas has not published a control protocol for the HD96; the module was built by observing the console's own network traffic, for interoperability.
+
+**Tested on:** HD96-24 with firmware 2.4.x. HD96-Air and older firmware are not tested yet.
 
 ## What it does
 
