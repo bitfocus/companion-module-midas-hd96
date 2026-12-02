@@ -1,6 +1,6 @@
 {
   "name": "companion-module-midas-hd96",
-  "version": "0.5.0",
+  "version": "1.0.0",
   "description": "Companion module for the Midas Heritage HD96-24 console (experimental, protocol worked out from network traffic)",
   "main": "main.js",
   "engines": {
