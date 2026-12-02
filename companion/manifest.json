@@ -1,0 +1,23 @@
+{
+  "id": "midas-hd96",
+  "name": "Midas HD96",
+  "shortname": "hd96",
+  "description": "Control the Midas Heritage HD96-24 console over the network (experimental)",
+  "manufacturer": "Midas",
+  "products": ["Heritage HD96-24"],
+  "keywords": ["mixer", "console", "audio", "midas", "heritage", "hd96", "mute", "fader"],
+  "version": "0.0.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/bitfocus/companion-module-midas-hd96.git",
+  "bugs": "https://github.com/bitfocus/companion-module-midas-hd96/issues",
+  "maintainers": [
+    { "name": "Davi Queiroz", "email": "daviqueiroz89@gmail.com" }
+  ],
+  "legacyIds": [],
+  "runtime": {
+    "type": "node22",
+    "api": "nodejs-ipc",
+    "apiVersion": "1.14.1",
+    "entrypoint": "../main.js"
+  }
+}

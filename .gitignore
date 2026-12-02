@@ -1,0 +1,13 @@
+node_modules/
+package-lock.json
+/pkg
+/*.tgz
+DEBUG-*
+/.yarn
+captures/
+firmware/
+
+# Local protocol lab and notes: not part of the module
+TESTES.md
+tools/hd96-probe.js
+tools/osc.js
